@@ -12,10 +12,10 @@ jobs:
     echo-goodbye:
       runs-on: ubuntu-latest
       steps:
-        - name: failed step
+        - name: success step
           run: |
-            echo "I Will fail"
-            exit 1
+            echo "I Will succeed"
+            exit 0
         - name: Say Goodbye
           run: echo "Goodbye!"
 
